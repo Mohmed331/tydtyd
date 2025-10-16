@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuHome"
+        android:title="Home"
+        android:icon="@drawable/home"/>
+    <item
+        android:id="@+id/menuDash"
+        android:title="Dash Board"
+        android:icon="@drawable/dash"/>
+    <item
+        android:id="@+id/menuAdd"
+        android:title="Add"
+        android:icon="@drawable/add"/>
+    <item
+        android:id="@+id/menuUpdate"
+        android:title="Update"
+        android:icon="@drawable/update"/>
+</menu>
